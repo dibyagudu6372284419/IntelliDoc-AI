@@ -78,19 +78,23 @@ IntelliDoc AI combines Large Language Models (LLMs), vector search, and document
 
 ## 📸 Application Screenshots
 
-Screenshots of the IntelliDoc AI application.
-
 ### 1. Login and Registration
+![Login and Registration](./screenshots/login.png)
 
 ### 2. Dashboard
+![Dashboard](./screenshots/dashboard.png)
 
 ### 3. Document Management
+![Document Management](./screenshots/documents.png)
 
 ### 4. AI Assistant
+![AI Assistant](./screenshots/ai-assistant.png)
 
 ### 5. Analytics Dashboard
+![Analytics Dashboard](./screenshots/analytics.png)
 
 ### 6. Settings
+![Settings](./screenshots/settings.png)
 
 ---
 
